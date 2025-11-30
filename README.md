@@ -2,6 +2,10 @@
 
 A beautiful, modern web application to create LinkedIn-ready year-in-review images showcasing your GitHub contributions and achievements.
 
+## 📸 Example
+
+![GitHub Year in Review Example](./github-year-in-review_example.png)
+
 ## ✨ Features
 
 - 📊 **Comprehensive Statistics** - Track commits, PRs, stars, languages, and more
@@ -55,7 +59,7 @@ npm run dev
 
 ## 🎨 Image Specifications
 
-- **Dimensions**: 1200×627px (LinkedIn post optimized)
+- **Dimensions**: 1200×480px (Social media optimized)
 - **Format**: PNG
 - **Resolution**: High resolution (2x scale for crisp images)
 - **Ready to Share**: Perfect for LinkedIn, Twitter, and other social platforms
