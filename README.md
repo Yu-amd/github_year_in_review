@@ -2,21 +2,21 @@
 
 A beautiful, modern web application to create LinkedIn-ready year-in-review images showcasing your GitHub contributions and achievements.
 
-## 📸 Example
+## Example
 
 ![GitHub Year in Review Example](./github-year-in-review_example.png)
 
-## ✨ Features
+## Features
 
-- 📊 **Comprehensive Statistics** - Track commits, PRs, stars, languages, and more
-- 🎨 **Beautiful Design** - Modern, responsive UI with dark mode support
-- 📱 **Fully Responsive** - Works perfectly on desktop, tablet, and mobile
-- 🚀 **Fast & Optimized** - Smart caching and rate limit management
-- 🎯 **Customizable Metrics** - Choose which statistics to display
-- 📸 **High-Quality Export** - LinkedIn-optimized images (1200×627px)
-- 🔒 **Privacy-First** - All processing happens client-side, tokens stored locally
+- **Comprehensive Statistics** - Track commits, PRs, stars, languages, and more
+- **Beautiful Design** - Modern, responsive UI with dark mode support
+- **Fully Responsive** - Works perfectly on desktop, tablet, and mobile
+- **Fast & Optimized** - Smart caching and rate limit management
+- **Customizable Metrics** - Choose which statistics to display
+- **High-Quality Export** - LinkedIn-optimized images (1200×480px)
+- **Privacy-First** - All processing happens client-side, tokens stored locally
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -48,7 +48,7 @@ npm run dev
 
 5. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-## 📖 Usage
+## Usage
 
 1. Enter your GitHub username in the form
 2. (Optional) Add your GitHub Personal Access Token for higher rate limits
@@ -57,14 +57,14 @@ npm run dev
 5. Preview your year-in-review card
 6. Click "Download LinkedIn-Ready Image" to save
 
-## 🎨 Image Specifications
+## Image Specifications
 
 - **Dimensions**: 1200×480px (Social media optimized)
 - **Format**: PNG
 - **Resolution**: High resolution (2x scale for crisp images)
 - **Ready to Share**: Perfect for LinkedIn, Twitter, and other social platforms
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: Next.js 14 (App Router)
 - **UI**: React 18 with TypeScript
@@ -73,7 +73,7 @@ npm run dev
 - **API**: GitHub REST API & GraphQL API
 - **State Management**: React Hooks
 
-## 📊 Metrics Available
+## Metrics Available
 
 ### Core Metrics
 - Total Contributions
@@ -97,7 +97,7 @@ npm run dev
 - Net Lines of Code
 - Average Files per Commit
 
-## 🔐 Rate Limits & GitHub Token
+## Rate Limits & GitHub Token
 
 GitHub's API has rate limits:
 - **Without token**: 60 requests/hour (very limited)
@@ -118,7 +118,7 @@ GitHub's API has rate limits:
 
 **Note**: Tokens entered in the form are saved locally in your browser and never sent to any server except GitHub's API.
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 github_year_in_review/
@@ -137,35 +137,35 @@ github_year_in_review/
 └── public/               # Static assets
 ```
 
-## 🎯 Key Improvements
+## Key Improvements
 
 ### Architecture
-- ✅ Modular API client with proper error handling
-- ✅ Smart caching system to reduce API calls
-- ✅ Separated concerns (client, calculator, cache)
-- ✅ Custom hooks for state management
+- Modular API client with proper error handling
+- Smart caching system to reduce API calls
+- Separated concerns (client, calculator, cache)
+- Custom hooks for state management
 
 ### User Experience
-- ✅ Modern, responsive design
-- ✅ Smooth animations and transitions
-- ✅ Better loading states
-- ✅ Improved error messages
-- ✅ Dark mode support
+- Modern, responsive design
+- Smooth animations and transitions
+- Better loading states
+- Improved error messages
+- Dark mode support
 
 ### Code Quality
-- ✅ Enhanced TypeScript types
-- ✅ Input validation
-- ✅ Better error handling
-- ✅ Reusable UI components
-- ✅ Clean code structure
+- Enhanced TypeScript types
+- Input validation
+- Better error handling
+- Reusable UI components
+- Clean code structure
 
 ### Performance
-- ✅ Request caching
-- ✅ Optimized API calls
-- ✅ Rate limit management
-- ✅ Efficient rendering
+- Request caching
+- Optimized API calls
+- Rate limit management
+- Efficient rendering
 
-## 📝 Development
+## Development
 
 ### Available Scripts
 
@@ -178,15 +178,15 @@ github_year_in_review/
 
 - `GITHUB_TOKEN` (optional) - GitHub Personal Access Token for higher rate limits
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
+## License
 
 This project is open source and available under the MIT License.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Built with [Next.js](https://nextjs.org/)
 - Styled with [Tailwind CSS](https://tailwindcss.com/)
